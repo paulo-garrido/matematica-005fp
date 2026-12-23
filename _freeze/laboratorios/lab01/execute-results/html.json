@@ -1,0 +1,15 @@
+{
+  "hash": "22470f9beddd45a6930189b08257bee5",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Laboratorio 1 · Por definir\"\ndescription: \"Práctica por definir\"\n# date: AAAA-MM-DD        # Por definir\norder: 1\nexecute:\n  echo: true\n  warning: false\n---\n\n::: aviso\n### Entrega\n\n**Fecha límite:** Por definir · **Formato:** Por definir\n:::\n\n## Objetivo\n\nPor definir.\n\n## Datos\n\nPor definir. Los archivos de datos se guardan en `laboratorios/` y se enlazan aquí.\n\n## Paso 1 · Preparar\n\n\n::: {.cell}\n\n```{.r .cell-code}\n# Por definir: paquetes y datos del laboratorio\nR.version.string\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] \"R version 4.3.3 (2024-02-29)\"\n```\n\n\n:::\n:::\n\n\n## Preguntas\n\n1. Por definir.\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

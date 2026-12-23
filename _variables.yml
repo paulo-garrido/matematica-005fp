@@ -1,0 +1,30 @@
+# ==========================================================
+# DATOS DEL CURSO
+# Se usan en las páginas con  {{< var curso.nombre >}}
+# Lo que falta dice "Por definir": buscar ese texto en el repositorio.
+# (En _quarto.yml hay que escribirlos a mano: menú y pie.)
+# ==========================================================
+
+curso:
+  codigo: "005 FP"
+  nombre: "Matemática Aplicada para Proyectos"
+  ciclo: "2027-I"
+  lema: "Matemática Aplicada para Proyectos"            # Por definir: frase que diga para qué sirve el curso (título grande de la portada)
+  descripcion: "Herramientas matemáticas para modelar, optimizar y evaluar proyectos de inversión."
+  horario: "Por definir"
+  modalidad: "Por definir"
+  sesiones: "Por definir"
+  laboratorios: "Por definir"
+  repositorio: "https://github.com/paulo-garrido/matematica-005fp"
+
+programa:
+  maestria: "Maestría en Formulación y Evaluación de Proyectos"
+  escuela: "Escuela de Estudios de Postgrado"
+  facultad: "Facultad de Ciencias Económicas"
+  universidad: "Universidad de San Carlos de Guatemala"
+
+docente:
+  nombre: "Paulo Garrido"
+  titulo: "Docente del curso"
+  correo: "Correo por definir"
+  pagina: "https://paulo-garrido.github.io/"

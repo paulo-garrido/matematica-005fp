@@ -1,0 +1,35 @@
+---
+title: "Laboratorio 1 · Por definir"
+description: "Práctica por definir"
+# date: AAAA-MM-DD        # Por definir
+order: 1
+execute:
+  echo: true
+  warning: false
+---
+
+::: aviso
+### Entrega
+
+**Fecha límite:** Por definir · **Formato:** Por definir
+:::
+
+## Objetivo
+
+Por definir.
+
+## Datos
+
+Por definir. Los archivos de datos se guardan en `laboratorios/` y se enlazan aquí.
+
+## Paso 1 · Preparar
+
+```{r}
+#| label: preparar
+# Por definir: paquetes y datos del laboratorio
+R.version.string
+```
+
+## Preguntas
+
+1. Por definir.

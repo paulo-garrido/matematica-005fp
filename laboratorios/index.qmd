@@ -1,0 +1,24 @@
+---
+title: "Laboratorios"
+subtitle: "Aplicaciones prácticas en R"
+toc: false
+listing:
+  contents: "lab*.qmd"
+  type: table
+  sort: "order"
+  fields: [order, title, date, description]
+  field-display-names:
+    order: "N.º"
+    title: "Laboratorio"
+    date: "Sesión"
+    description: "Qué se practica"
+  date-format: "D MMM YYYY"
+  filter-ui: false
+  sort-ui: false
+---
+
+::: aviso
+### Antes de empezar
+
+Instala [R](https://cran.r-project.org/) y [RStudio](https://posit.co/download/rstudio-desktop/). Cada laboratorio indica los paquetes que necesita.
+:::

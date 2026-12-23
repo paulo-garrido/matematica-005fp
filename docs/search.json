@@ -1,0 +1,212 @@
+[
+  {
+    "objectID": "tareas/tarea01.html",
+    "href": "tareas/tarea01.html",
+    "title": "Tarea 1 · Por definir",
+    "section": "",
+    "text": "Fecha límite: Por definir · Formato: Por definir · Ponderación: Por definir"
+  },
+  {
+    "objectID": "tareas/tarea01.html#instrucciones",
+    "href": "tareas/tarea01.html#instrucciones",
+    "title": "Tarea 1 · Por definir",
+    "section": "Instrucciones",
+    "text": "Instrucciones\n\nPor definir."
+  },
+  {
+    "objectID": "tareas/tarea01.html#rúbrica",
+    "href": "tareas/tarea01.html#rúbrica",
+    "title": "Tarea 1 · Por definir",
+    "section": "Rúbrica",
+    "text": "Rúbrica\n\n\n\nCriterio\nExcelente\nSatisfactorio\nInsuficiente\nPuntos\n\n\n\n\nPor definir\nPor definir\nPor definir\nPor definir\nPor definir"
+  },
+  {
+    "objectID": "sesiones/sesion01.html",
+    "href": "sesiones/sesion01.html",
+    "title": "Sesión 1 · Por definir",
+    "section": "",
+    "text": "Por definir."
+  },
+  {
+    "objectID": "sesiones/sesion01.html#objetivo",
+    "href": "sesiones/sesion01.html#objetivo",
+    "title": "Sesión 1 · Por definir",
+    "section": "",
+    "text": "Por definir."
+  },
+  {
+    "objectID": "sesiones/sesion01.html#materiales",
+    "href": "sesiones/sesion01.html#materiales",
+    "title": "Sesión 1 · Por definir",
+    "section": "Materiales",
+    "text": "Materiales\n\n Presentación\n Laboratorio 1\n Lecturas"
+  },
+  {
+    "objectID": "sesiones/sesion01.html#contenido",
+    "href": "sesiones/sesion01.html#contenido",
+    "title": "Sesión 1 · Por definir",
+    "section": "Contenido",
+    "text": "Contenido\nPor definir.\n\nPara la próxima sesión\nPor definir."
+  },
+  {
+    "objectID": "programa.html",
+    "href": "programa.html",
+    "title": "Programa del curso",
+    "section": "",
+    "text": "Por definir: el programa aprobado se publicará aquí en PDF."
+  },
+  {
+    "objectID": "programa.html#datos-del-curso",
+    "href": "programa.html#datos-del-curso",
+    "title": "Programa del curso",
+    "section": "Datos del curso",
+    "text": "Datos del curso\n\n\n\n\n\n\n\nCurso\nMatemática Aplicada para Proyectos · 005 FP\n\n\nCiclo\n2027-I\n\n\nDocente\nPaulo Garrido\n\n\nHorario\nPor definir\n\n\nModalidad\nPor definir"
+  },
+  {
+    "objectID": "programa.html#descripción",
+    "href": "programa.html#descripción",
+    "title": "Programa del curso",
+    "section": "Descripción",
+    "text": "Descripción\nHerramientas matemáticas para modelar, optimizar y evaluar proyectos de inversión."
+  },
+  {
+    "objectID": "programa.html#objetivos",
+    "href": "programa.html#objetivos",
+    "title": "Programa del curso",
+    "section": "Objetivos",
+    "text": "Objetivos\n\nGeneral. Por definir.\nEspecíficos. Por definir."
+  },
+  {
+    "objectID": "programa.html#contenido",
+    "href": "programa.html#contenido",
+    "title": "Programa del curso",
+    "section": "Contenido",
+    "text": "Contenido\n\n\n\nSesión\nFecha\nTema\nLaboratorio / tarea\n\n\n\n\n1\nPor definir\nPor definir\nPor definir"
+  },
+  {
+    "objectID": "programa.html#evaluación",
+    "href": "programa.html#evaluación",
+    "title": "Programa del curso",
+    "section": "Evaluación",
+    "text": "Evaluación\n\n\n\nComponente\nPonderación\n\n\n\n\nLaboratorios\nPor definir\n\n\nTareas\nPor definir\n\n\nTotal\n100 %"
+  },
+  {
+    "objectID": "programa.html#bibliografía",
+    "href": "programa.html#bibliografía",
+    "title": "Programa del curso",
+    "section": "Bibliografía",
+    "text": "Bibliografía\nPor definir. Se amplía en Lecturas."
+  },
+  {
+    "objectID": "lecturas/index.html",
+    "href": "lecturas/index.html",
+    "title": "Lecturas",
+    "section": "",
+    "text": "Por definir."
+  },
+  {
+    "objectID": "lecturas/index.html#bibliografía-básica",
+    "href": "lecturas/index.html#bibliografía-básica",
+    "title": "Lecturas",
+    "section": "",
+    "text": "Por definir."
+  },
+  {
+    "objectID": "lecturas/index.html#lecturas-por-sesión",
+    "href": "lecturas/index.html#lecturas-por-sesión",
+    "title": "Lecturas",
+    "section": "Lecturas por sesión",
+    "text": "Lecturas por sesión\n\nSesión 1\nPor definir. Los PDF se guardan en lecturas/recursos/ y se enlazan aquí."
+  },
+  {
+    "objectID": "lecturas/index.html#recursos-complementarios",
+    "href": "lecturas/index.html#recursos-complementarios",
+    "title": "Lecturas",
+    "section": "Recursos complementarios",
+    "text": "Recursos complementarios\n\nBanco de Guatemala · Estadísticas"
+  },
+  {
+    "objectID": "laboratorios/index.html",
+    "href": "laboratorios/index.html",
+    "title": "Laboratorios",
+    "section": "",
+    "text": "Antes de empezar\nInstala R y RStudio. Cada laboratorio indica los paquetes que necesita.\n\n\n\n\n\n\n\n\n\n\n\nN.º\n\n\n\nLaboratorio\n\n\n\nSesión\n\n\n\nQué se practica\n\n\n\n\n\n\n\n\n1\n\n\nLaboratorio 1 · Por definir\n\n\n \n\n\nPráctica por definir\n\n\n\n\n\n\nNo hay resultados\n Volver arriba"
+  },
+  {
+    "objectID": "docente.html",
+    "href": "docente.html",
+    "title": "Docente",
+    "section": "",
+    "text": "Docente del curso\n\n\n\nEconomista egresado de la Facultad de Ciencias Económicas de la Universidad de San Carlos de Guatemala. Posee una Maestría en Administración Financiera, obtenida con distinción Magna Cum Laude en la Escuela de Estudios de Postgrado de la misma universidad, y cuenta con un Diplomado en Estadística para Investigadores, impartido por el Instituto Nacional de Estadística y la Dirección General de Investigación de la Universidad de San Carlos de Guatemala.\nActualmente cursa el Programa de Estudios Superiores en Banca Central, Mención en Economía y Finanzas Aplicadas, desarrollado por el Banco de Guatemala, el Centro de Estudios Monetarios Latinoamericanos (CEMLA) y la Universidad Rafael Landívar (URL). Asimismo, es candidato a Doctor en Desarrollo Sostenible en el Instituto de Desarrollo Sostenible de la Universidad Galileo.\nSu experiencia profesional se vincula con el análisis macroeconómico y la elaboración de estadísticas económicas, particularmente en el ámbito de las cuentas nacionales y la medición de la actividad económica.\nSu enfoque docente procura combinar una exposición pedagógica de la teoría económica con el rigor analítico y cuantitativo que caracteriza a la economía moderna, promoviendo que el estudiante no solo comprenda los conceptos, sino que desarrolle capacidad para interpretar fenómenos económicos y analizar evidencia empírica.\n\n\n\nMacroeconomía Cuentas nacionales Estadísticas macroeconómicas Política monetaria Econometría Desarrollo sostenible\n\n\n\n\nCorreo por definir · Página docente"
+  },
+  {
+    "objectID": "docente.html#section",
+    "href": "docente.html#section",
+    "title": "Docente",
+    "section": "",
+    "text": "Economista egresado de la Facultad de Ciencias Económicas de la Universidad de San Carlos de Guatemala. Posee una Maestría en Administración Financiera, obtenida con distinción Magna Cum Laude en la Escuela de Estudios de Postgrado de la misma universidad, y cuenta con un Diplomado en Estadística para Investigadores, impartido por el Instituto Nacional de Estadística y la Dirección General de Investigación de la Universidad de San Carlos de Guatemala.\nActualmente cursa el Programa de Estudios Superiores en Banca Central, Mención en Economía y Finanzas Aplicadas, desarrollado por el Banco de Guatemala, el Centro de Estudios Monetarios Latinoamericanos (CEMLA) y la Universidad Rafael Landívar (URL). Asimismo, es candidato a Doctor en Desarrollo Sostenible en el Instituto de Desarrollo Sostenible de la Universidad Galileo.\nSu experiencia profesional se vincula con el análisis macroeconómico y la elaboración de estadísticas económicas, particularmente en el ámbito de las cuentas nacionales y la medición de la actividad económica.\nSu enfoque docente procura combinar una exposición pedagógica de la teoría económica con el rigor analítico y cuantitativo que caracteriza a la economía moderna, promoviendo que el estudiante no solo comprenda los conceptos, sino que desarrolle capacidad para interpretar fenómenos económicos y analizar evidencia empírica.\n\n\n\nMacroeconomía Cuentas nacionales Estadísticas macroeconómicas Política monetaria Econometría Desarrollo sostenible\n\n\n\n\nCorreo por definir · Página docente"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Inicio",
+    "section": "",
+    "text": "Matemática Aplicada para Proyectos · 005 FP\nCurso 2027-I\n\n\n\nMaestría en Formulación y Evaluación de Proyectos\n\n\n\n\nEscuela de Estudios de Postgrado · 005 FP · Ciclo 2027-I\n\n\nExplorar sesiones →\nVer programa\n\n\n\n\nEscuela de Estudios de Postgrado\nFacultad de Ciencias Económicas · Universidad de San Carlos de Guatemala"
+  },
+  {
+    "objectID": "index.html#section-1",
+    "href": "index.html#section-1",
+    "title": "Inicio",
+    "section": "Herramientas matemáticas para modelar, optimizar y evaluar proyectos de inversión.",
+    "text": "Herramientas matemáticas para modelar, optimizar y evaluar proyectos de inversión.\nPor definir: presentación del curso (qué problemas aborda, qué herramientas desarrolla y cómo se aplican a la formulación y evaluación de proyectos)."
+  },
+  {
+    "objectID": "laboratorios/lab01.html",
+    "href": "laboratorios/lab01.html",
+    "title": "Laboratorio 1 · Por definir",
+    "section": "",
+    "text": "Fecha límite: Por definir · Formato: Por definir"
+  },
+  {
+    "objectID": "laboratorios/lab01.html#objetivo",
+    "href": "laboratorios/lab01.html#objetivo",
+    "title": "Laboratorio 1 · Por definir",
+    "section": "Objetivo",
+    "text": "Objetivo\nPor definir."
+  },
+  {
+    "objectID": "laboratorios/lab01.html#datos",
+    "href": "laboratorios/lab01.html#datos",
+    "title": "Laboratorio 1 · Por definir",
+    "section": "Datos",
+    "text": "Datos\nPor definir. Los archivos de datos se guardan en laboratorios/ y se enlazan aquí."
+  },
+  {
+    "objectID": "laboratorios/lab01.html#paso-1-preparar",
+    "href": "laboratorios/lab01.html#paso-1-preparar",
+    "title": "Laboratorio 1 · Por definir",
+    "section": "Paso 1 · Preparar",
+    "text": "Paso 1 · Preparar\n\n# Por definir: paquetes y datos del laboratorio\nR.version.string\n\n[1] \"R version 4.3.3 (2024-02-29)\""
+  },
+  {
+    "objectID": "laboratorios/lab01.html#preguntas",
+    "href": "laboratorios/lab01.html#preguntas",
+    "title": "Laboratorio 1 · Por definir",
+    "section": "Preguntas",
+    "text": "Preguntas\n\nPor definir."
+  },
+  {
+    "objectID": "sesiones/index.html",
+    "href": "sesiones/index.html",
+    "title": "Sesiones",
+    "section": "",
+    "text": "N.º\n\n\n\nSesión\n\n\n\nFecha\n\n\n\nTema\n\n\n\n\n\n\n\n\n1\n\n\nSesión 1 · Por definir\n\n\n \n\n\nTema por definir\n\n\n\n\n\n\nNo hay resultados\n Volver arriba"
+  },
+  {
+    "objectID": "tareas/index.html",
+    "href": "tareas/index.html",
+    "title": "Tareas",
+    "section": "",
+    "text": "N.º\n\n\n\nTarea\n\n\n\nEntrega\n\n\n\nDescripción\n\n\n\n\n\n\n\n\n1\n\n\nTarea 1 · Por definir\n\n\n \n\n\nActividad por definir\n\n\n\n\n\n\nNo hay resultados\n Volver arriba"
+  }
+]
